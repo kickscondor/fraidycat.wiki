@@ -12,6 +12,7 @@ This is "the mood" around Fraidycat.
 - All data is on *your* machine.
 - All software is on *your* machine.
 - Any connecting sync or communication must be optional icing.
+- Easy come, easy go.
 
 ### On the Network
 
