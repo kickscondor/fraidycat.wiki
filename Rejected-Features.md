@@ -9,3 +9,9 @@ However, Fraidycat is not focused on post-reading. Fraidycat gives you an overvi
 This ties in with the above. Since unread posts aren't tracked, Fraidycat can't notify you of new posts.
 
 Regardless, Fraidycat doesn't want to be a tool with notifications.
+
+### Real-time, Daily, Weekly, All on One Page
+
+Originally, Fraidycat had all follows from a tag on a single long page. However, my early testers didn't seem to like it and they ALL independently suggested that I switch to separate pages.
+
+Now that some time has passed, I like this change! Any follows that aren't real-time SHOULD be pushed out of view. We don't want to be distracted by them. This is good.
