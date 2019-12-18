@@ -19,3 +19,6 @@ This is "the mood" around Fraidycat.
 - No tracking usage of Fraidycat.
 - Avoid telling the network what you're up to.
 - Vanilla user-agent.
+- Aggressive work *for* you, not against you.
+
+To sum up: an honest, hard-working, reliable assistant.
