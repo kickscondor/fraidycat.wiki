@@ -1,2 +1,3 @@
 * Twitch. *(underway)*
-* Spotify.
+* Spotify. (Including Spotify artist URLs.)
+* Email newsletters.
