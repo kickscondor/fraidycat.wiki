@@ -10,7 +10,7 @@ This ties in with the above. Since unread posts aren't tracked, Fraidycat can't 
 
 Regardless, Fraidycat doesn't want to be a tool with notifications.
 
-### Real-time, Daily, Weekly, All on One Page
+## Real-time, Daily, Weekly, All on One Page
 
 Originally, Fraidycat had all follows from a tag on a single long page. However, my early testers didn't seem to like it and they ALL independently suggested that I switch to separate pages.
 
