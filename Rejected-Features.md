@@ -1,0 +1,11 @@
+## Unread Messages / Mark All Read
+
+Since Fraidycat seems somewhat like an RSS reader, many people expect it to work like an inbox - showing you unread posts and tracking where you left off. Don't get me wrong - this is a very useful and common feature in software!
+
+However, Fraidycat is not focused on post-reading. Fraidycat gives you an overview of what's happening and expects that you won't read most of the posts out there. This should allow you to follow a lot more people that you could in an RSS reader. Once you are following hundreds of people, tracking unread posts makes no sense.
+
+## Notification of New Posts
+
+This ties in with the above. Since unread posts aren't tracked, Fraidycat can't notify you of new posts.
+
+Regardless, Fraidycat doesn't want to be a tool with notifications.
