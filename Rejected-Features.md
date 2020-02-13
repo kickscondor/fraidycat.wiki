@@ -10,6 +10,12 @@ This ties in with the above. Since unread posts aren't tracked, Fraidycat can't 
 
 Regardless, Fraidycat doesn't want to be a tool with notifications.
 
+## Reduce Web Extension Permissions
+
+I am with you on this one! I wish I could reduce the RIDICULOUS web extension permissions that Fraidycat asks for. I don't need access to all websites that you visit!! It's stupid.
+
+I also already have issue #51 tracking this problem. You can see the problems laid out there.
+
 ## Real-time, Daily, Weekly, All on One Page
 
 Originally, Fraidycat had all follows from a tag on a single long page. However, my early testers didn't seem to like it and they ALL independently suggested that I switch to separate pages.
