@@ -14,7 +14,7 @@ Regardless, Fraidycat doesn't want to be a tool with notifications.
 
 I am with you on this one! I wish I could reduce the RIDICULOUS web extension permissions that Fraidycat asks for. I don't need access to all websites that you visit!! It's stupid.
 
-I also already have issue #51 tracking this problem. You can see the problems laid out there.
+I also already have issue [#51](https://github.com/kickscondor/fraidycat/issues/51) tracking this problem. You can see the problems laid out there.
 
 ## Real-time, Daily, Weekly, All on One Page
 
