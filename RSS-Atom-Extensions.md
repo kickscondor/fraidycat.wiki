@@ -6,6 +6,10 @@ In this document, the namespace prefix "fc:" is used for the above Namespace URI
 
 The "status" element contains an ephemeral notice, indicating the current activity at this resource. So, in the case of a blog feed, a "status" can contain a pinned post or a livestream status.
 
+# RELAX NG Compact Schema
+
+This appendix is informative.
+
     status =
        element fc:status {
          atomCommonAttributes,
