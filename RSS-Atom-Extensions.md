@@ -6,25 +6,25 @@ In this document, the namespace prefix "fc:" is used for the above Namespace URI
 
 The "status" element contains an ephemeral notice, indicating the current activity at this resource. So, in the case of a blog feed, a "status" can contain a pinned post or a livestream status.
 
-  status =
-     element fc:status {
-       atomCommonAttributes,
-       type,
-       label?,
-       (atomAuthor*
-       & atomCategory*
-       & atomContent?
-       & atomContributor*
-       & atomId
-       & atomLink*
-       & atomPublished?
-       & atomRights?
-       & atomSource?
-       & atomSummary?
-       & atomTitle
-       & atomUpdated
-       & extensionElement*)
-     }
+    status =
+       element fc:status {
+         atomCommonAttributes,
+         type,
+         label?,
+         (atomAuthor*
+         & atomCategory*
+         & atomContent?
+         & atomContributor*
+         & atomId
+         & atomLink*
+         & atomPublished?
+         & atomRights?
+         & atomSource?
+         & atomSummary?
+         & atomTitle
+         & atomUpdated
+         & extensionElement*)
+       }
 
-  type = attribute type { fraidycatStatusType }
-  source = attribute source { "live" | "pinned" | "urgent" }
+    type = attribute type { fraidycatStatusType }
+    source = attribute source { "live" | "pinned" | "urgent" }
