@@ -6,7 +6,7 @@ Download the latest zip from the [releases](https://github.com/kickscondor/fraid
 2. Open the Firefox menu and select **Add-ons**.
 3. Click the settings (gear) dropdown.
 4. Select **Debug Add-ons**.
-5. The *Debugging* page should open, click **Load Temporary Add-on...*.
+5. The *Debugging* page should open, click **Load Temporary Add-on...**.
 6. Select the **manifest** file in the directory from step 1 and click **Open**.
 
 
