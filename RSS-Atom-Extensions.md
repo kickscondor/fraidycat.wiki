@@ -4,7 +4,7 @@ In this document, the namespace prefix "fc:" is used for the above Namespace URI
 
 # The 'status' Extension Element
 
-The "status" element contains an ephemeral notice, indicating the current activity at this resource. So, in the case of a blog feed, a "status" can contain a pinned post, an Instagram-style story or a livestream status. To avoid having existing feed readers treat these items as incoming entries, a separate `fc:status` element has been created, very similar to the existing `atom:entry` tag.
+The "status" element contains an ephemeral notice, indicating the current activity at this resource. The element MAY contain a "type" attribute identifying the So, in the case of a blog feed, a "status" can contain a pinned post, an Instagram-style story or a livestream status. To avoid having existing feed readers treat these items as incoming entries, a separate `fc:status` element has been created, very similar to the existing `atom:entry` tag.
 
     <feed xmlns="http://www.w3.org/2005/Atom" xml:fc="http://fraidyc.at/ext/1.0">
       <fc:status type="pinned">
@@ -23,7 +23,9 @@ Valid `type` attributes are:
 * **"info"** (default): If no `type` is supplied, this is the default.
 * **"pinned"**: Indicates a status that is also a normal feed entry. This can help prevent duplicates and also expects the `link` tag to be present.
 * **"live"**: The author of this content is currently livestreaming at the URL supplied by the `link` tag. (As opposed to *pinned* posts, this is likely an external URL. Though there is no restriction on either.)
-* **"urgent"**: A sitewide alert. These (like 'info' statuses) often have an 'expires' tag as well.
+* **"urgent"**: A sitewide alert. These (like 'info' statuses) often have an 'expires' tag as well. If not, it is expected that the status will notify readers of a important permanent change, such as the site's closing or of migration to a new platform.
+
+
 
 # RELAX NG Compact Schema
 
