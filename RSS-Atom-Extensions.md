@@ -25,7 +25,7 @@ Valid `type` attributes are:
 * **"live"**: The author of this content is currently livestreaming at the URL supplied by the `link` tag. (As opposed to *pinned* posts, this is likely an external URL. Though there is no restriction on either.)
 * **"urgent"**: A sitewide alert. These (like 'info' statuses) often have an 'expires' tag as well. If not, it is expected that the status will notify readers of a important permanent change, such as the site's closing or of migration to a new platform.
 
-
+https://tools.ietf.org/html/draft-snell-atompub-feed-expires-06#section-3
 
 # RELAX NG Compact Schema
 
