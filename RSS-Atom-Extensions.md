@@ -20,10 +20,10 @@ This is an example of how a pinned tweet (on Twitter) would be encoded as an Ato
 
 Valid `type` attributes are:
 
-* *info* (default): If no `type` is supplied, this is the default.
-* *pinned*: Indicates a status that is also a normal feed entry. This can help prevent duplicates and also expects the `link` tag to be present.
-* *live*: The author of this content is currently livestreaming at the URL supplied by the `link` tag. (As opposed to *pinned* posts, this is likely an external URL. Though there is no restriction on either.)
-* *urgent*: A sitewide alert. These (like 'info' statuses) often have an 'expires' tag as well.
+* **"info"** (default): If no `type` is supplied, this is the default.
+* **"pinned"**: Indicates a status that is also a normal feed entry. This can help prevent duplicates and also expects the `link` tag to be present.
+* **"live"**: The author of this content is currently livestreaming at the URL supplied by the `link` tag. (As opposed to *pinned* posts, this is likely an external URL. Though there is no restriction on either.)
+* **"urgent"**: A sitewide alert. These (like 'info' statuses) often have an 'expires' tag as well.
 
 # RELAX NG Compact Schema
 
