@@ -27,6 +27,8 @@ Valid `type` attributes are:
 
 https://tools.ietf.org/html/draft-snell-atompub-feed-expires-06#section-3
 
+http://www.rssboard.org/media-rss#media-status
+
 # RELAX NG Compact Schema
 
 This appendix is informative.
