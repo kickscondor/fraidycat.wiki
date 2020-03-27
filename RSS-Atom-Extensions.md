@@ -82,13 +82,13 @@ This same tag can also be used in RSS feeds. However, you will need to use the a
 
 In JSON Feed, the `_status` extension is used.
 
-   "_status": [{
-     "id": "live-id",
-     "url": "https://twitch.tv/kickscondor",
-     "title": ".: FRAIDYCATS FUNTIMES :.",
-     "date_published": "2020-03-27T18:21:46.122Z",
-     "date_modified": "2020-03-27T18:21:46.122Z"
-   }]
+    "_status": [{
+      "id": "live-id",
+      "url": "https://twitch.tv/kickscondor",
+      "title": ".: FRAIDYCATS FUNTIMES :.",
+      "date_published": "2020-03-27T18:21:46.122Z",
+      "date_modified": "2020-03-27T18:21:46.122Z"
+    }]
 
 
 # RELAX NG Compact Schema
