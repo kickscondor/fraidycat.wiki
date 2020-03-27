@@ -14,11 +14,13 @@ A `status` contains the same elements normally found in an Atom `entry`. (Used f
         <link href="https://twitter.com/alienmelon/status/1126982065725902848"/>
         <summary>It's out! The Electric Zine Maker (public beta)</summary>
         <published>2020-03-01T17:28:01+00:00</published>
-        <updated>2019-05-10T22:47:17+00:00</updated>
+        <updated>2020-05-10T22:47:17+00:00</updated>
       </fc:status>
     </feed>
 
 This is an example of how a pinned tweet (on Twitter) would be encoded as an Atom Status.
+
+A feed MAY contain many statuses, in no particular order.
 
 Valid `type` attributes are:
 
@@ -39,9 +41,55 @@ Statuses also MAY have an optional `label` attribute. This can contain a Unicode
 
 (In Fraidycat, the RED CIRCLE 🔴 acts as the default label for 'live' statuses.)
 
-https://tools.ietf.org/html/draft-snell-atompub-feed-expires-06#section-3
+## Expiring Statuses
 
-http://www.rssboard.org/media-rss#media-status
+If you need a status to disappear at an exact time, you should use the [`age:expires`](https://tools.ietf.org/html/draft-snell-atompub-feed-expires-06#section-3) or [`age:max-age`](https://tools.ietf.org/html/draft-snell-atompub-feed-expires-06#section-4) tags.
+
+    <feed xmlns="http://www.w3.org/2005/Atom" xmlns:fc="http://fraidyc.at/ext/1.0"
+      xmlns:age="http://purl.org/atompub/age/1.0">
+      <fc:status type="pinned">
+        <id>tag:doingthings.daily,2020:pin</id>
+        <title>I'll be at Panera Bread until noon.</title>
+        <published>2020-05-01T10:28:01Z</published>
+        <age:expires>2020-05-01T12:20:00Z</age:expires>
+      </fc:status>
+    </feed>
+
+## Embedding Streams
+
+If you have a direct link to the video stream, you can supply that using a `media:content` tag.
+
+    <feed xmlns="http://www.w3.org/2005/Atom" xmlns:fc="http://fraidyc.at/ext/1.0">
+      <fc:status type="live">
+        <id>https://live.drewdevault.com</id>
+        <link href="https://live.drewdevault.com"/>
+        <title>Drew DeVault codes live</title>
+        <published>2020-03-27T20:28+00:00</published>
+        <updated>2020-03-27T20:28+00:00</updated>
+        <media:content medium="video" type="application/dash+xml"
+          url="https://live.drewdevault.com/dash/broadcast.mpd"/>
+      </fc:status>
+
+# RSS and JSON Feed
+
+This same tag can also be used in RSS feeds. However, you will need to use the appropriate elements found in an RSS `item`. (For example, using `pubDate` instead of `published`.)
+
+    <fc:status type="live" label="☂️">
+      <link>https://twitch.tv/kickscondor</link>
+      <title>.: FRAIDYCATS FUNTIMES :.</title>
+      <pubDate>2020-03-27T20:28+00:00</pubDate>
+    </fc:status>
+
+In JSON Feed, the `_status` extension is used.
+
+   "_status": [{
+     "id": "live-id",
+     "url": "https://twitch.tv/kickscondor",
+     "title": ".: FRAIDYCATS FUNTIMES :.",
+     "date_published": "2020-03-27T18:21:46.122Z",
+     "date_modified": "2020-03-27T18:21:46.122Z"
+   }]
+
 
 # RELAX NG Compact Schema
 
