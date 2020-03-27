@@ -6,7 +6,7 @@ In this document, the namespace prefix "fc:" is used for the above Namespace URI
 
 The "status" element contains an ephemeral notice, indicating the current activity at this resource. The element MAY contain a "type" attribute identifying the So, in the case of a blog feed, a "status" can contain a pinned post, an Instagram-style story or a livestream status. To avoid having existing feed readers treat these items as incoming entries, a separate `fc:status` element has been created, very similar to the existing `atom:entry` tag.
 
-    <feed xmlns="http://www.w3.org/2005/Atom" xml:fc="http://fraidyc.at/ext/1.0">
+    <feed xmlns="http://www.w3.org/2005/Atom" xmlns:fc="http://fraidyc.at/ext/1.0">
       <fc:status type="pinned">
         <id>https://twitter.com/alienmelon/status/1126982065725902848</id>
         <link href="https://twitter.com/alienmelon/status/1126982065725902848"/>
