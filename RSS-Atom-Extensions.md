@@ -59,7 +59,8 @@ If you need a status to disappear at an exact time, you should use the [`age:exp
 
 If you have a direct link to the video stream, you can supply that using a `media:content` tag.
 
-    <feed xmlns="http://www.w3.org/2005/Atom" xmlns:fc="http://fraidyc.at/ext/1.0">
+    <feed xmlns="http://www.w3.org/2005/Atom" xmlns:fc="http://fraidyc.at/ext/1.0"
+      xmlns:media="http://search.yahoo.com/mrss/">
       <fc:status type="live">
         <id>https://live.drewdevault.com</id>
         <link href="https://live.drewdevault.com"/>
@@ -69,6 +70,7 @@ If you have a direct link to the video stream, you can supply that using a `medi
         <media:content medium="video" type="application/dash+xml"
           url="https://live.drewdevault.com/dash/broadcast.mpd"/>
       </fc:status>
+    </feed>
 
 # RSS and JSON Feed
 
