@@ -21,9 +21,21 @@ This is an example of how a pinned tweet (on Twitter) would be encoded as an Ato
 Valid `type` attributes are:
 
 * **"info"** (default): If no `type` is supplied, this is the default.
-* **"pinned"**: Indicates a status that is also a normal feed entry. This can help prevent duplicates and also expects the `link` tag to be present.
-* **"live"**: The author of this content is currently livestreaming at the URL supplied by the `link` tag. (As opposed to *pinned* posts, this is likely an external URL. Though there is no restriction on either.)
-* **"urgent"**: A sitewide alert. These (like 'info' statuses) often have an 'expires' tag as well. If not, it is expected that the status will notify readers of a important permanent change, such as the site's closing or of migration to a new platform.
+* **"pinned"**: Indicates a status that is also a normal feed entry. This can help prevent duplicates and also expects the `link` tag to be present. *This is also expected to be a permanent URL - whereas the other types here can be transitory.*
+* **"live"**: The author of this content is currently livestreaming at the URL supplied by the `link` tag. (As opposed to *pinned* posts, this is likely an external URL. Though there is no restriction on either.) *This should only be used when actually streaming - to advertise the upcoming stream, the above 'info' and 'pinned' types work well.*
+* **"urgent"**: A sitewide alert. These (like 'info' statuses) often have an `expires` tag as well. If not, it is expected that the status will notify readers of a important permanent change, such as the site's closing or of migration to a new platform.
+
+Statuses also MAY have an optional `label` attribute. This can contain a Unicode character which can act as the icon for this status. (Feed readers may choose to limit this label to a single 
+
+    <fc:status type="live" label="☂️">
+      <id>tag:kickscondor.com,2020:live</id>
+      <link href="https://twitch.tv/kickscondor"/>
+      <title>.: FRAIDYCATS FUNTIMES :.</title>
+      <published>2020-03-27T20:28+00:00</published>
+      <updated>2020-03-27T20:28+00:00</updated>
+    </fc:status>
+
+(In Fraidycat, the RED CIRCLE 🔴 acts as the default label for 'live' statuses.)
 
 https://tools.ietf.org/html/draft-snell-atompub-feed-expires-06#section-3
 
