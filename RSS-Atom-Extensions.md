@@ -72,6 +72,28 @@ If you have a direct link to the video stream, you can supply that using a `medi
       </fc:status>
     </feed>
 
+This technique can also be used to post a series of Instagram-style 'stories' - by leaving off the `live` type and embedding the video segments.
+
+    <feed xmlns="http://www.w3.org/2005/Atom" xmlns:fc="http://fraidyc.at/ext/1.0"
+      xmlns:media="http://search.yahoo.com/mrss/">
+      <fc:status>
+        <id>https://kickscondor.com/stories/1</id>
+        <published>2020-03-27T20:28+00:00</published>
+        <updated>2020-03-27T20:28+00:00</updated>
+        <media:content medium="video" type="video/mp4"
+          url="https://stories.kickscondor.com/1.mp4" duration="12"/>
+      </fc:status>
+      <fc:status>
+        <id>https://kickscondor.com/stories/2</id>
+        <published>2020-03-27T20:29+00:00</published>
+        <updated>2020-03-27T20:29+00:00</updated>
+        <media:content medium="video" type="video/mp4"
+          url="https://stories.kickscondor.com/2.mp4" duration="20"/>
+      </fc:status>
+    </feed>
+
+It's useful to include the `duration` in these cases, to allow a overall timeline to be shown.
+
 # RSS and JSON Feed
 
 This same tag can also be used in RSS feeds. However, you will need to use the appropriate elements found in an RSS `item`. (For example, using `pubDate` instead of `published`.)
