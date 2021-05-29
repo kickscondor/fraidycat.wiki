@@ -1,4 +1,4 @@
-The page to view your follow right now is:
+The page to view your follows right now is:
 
     https://fraidyc.at/s/
 
@@ -16,3 +16,13 @@ So, instead, I moved the web app into a 'content script' that gets injected into
 
 So - this is the reason for the external URL. A performance reason! 😅
 
+## Does This Mean My Follows Get Sent to Fraidyc.at Domain?
+
+No! I keep no server logs for that domain. And only two requests are made by the extension:
+
+* `/s/index.html` which is basically a blank page that the extension can inject into. (For the performance reasons above.)
+* `/defs/social.json` which is the latest definition file for all the social networks. (This way I can fix when a site breaks without you needing to update your extension.)
+
+I'm sure you're like, "Why should I trust you?" Hey, I don't like this either! Just trying to do my best with the limitations I've been given. Feel free to suggest remedies!!
+
+In the meantime, you can verify what I'm saying by viewing the `Network` tab on the extension's background page.
