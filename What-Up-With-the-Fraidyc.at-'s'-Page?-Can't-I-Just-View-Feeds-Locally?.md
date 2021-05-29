@@ -1,3 +1,7 @@
+The page to view your follow right now is:
+
+    https://fraidyc.at/s/
+
 So - it's very unfortunate that I need this page - and I hope it will go away in the future! I would love for everything to be local - but the nature of extensions makes this very difficult.
 
 In fact, when Fraidycat first started, everything *was* local - and the URL to view feeds was: 
