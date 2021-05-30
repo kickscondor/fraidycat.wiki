@@ -1,4 +1,4 @@
-This came up in #220:
+This came up in [#220](https://github.com/kickscondor/fraidycat/issues/220):
 
 > My question: is it possible to inspect (and maybe even edit) the extension's synced feed list somewhere in Chrome, either using the JS console or some other tool? If anyone can point me in the right direction for spelunking, I'd be happy to investigate (and report back, if desired).
 
