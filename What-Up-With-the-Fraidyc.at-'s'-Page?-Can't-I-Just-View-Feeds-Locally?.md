@@ -12,7 +12,7 @@ The problem with this approach was that the background page (used to fetch feeds
 
 Unfortunately, extensions are not meant to be web apps - so I don't think putting background page and bundled pages in separate threads is a priority for the makers of Chrome and Firefox.
 
-So, instead, I moved the web app into a 'content script' that gets injected into `https://fraidyc.at/s/` and performance improved. Content scripts and background scripts don't appear to share a thread.
+The fix this, I moved the web app into a 'content script' - the only other type of script that can be included in an extension. This script gets injected into `https://fraidyc.at/s/` and performance improved immediately! Content scripts and background scripts don't appear to share a thread.
 
 So - this is the reason for the external URL. A performance reason! 😅
 
